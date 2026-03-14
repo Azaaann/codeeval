@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.env
+*.egg-info/
+dist/
+.venv/
+node_modules/
+frontend/dist/
+.pytest_cache/
+.coverage
+*.jsonl
+.ruff_cache/

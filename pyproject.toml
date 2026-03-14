@@ -1,0 +1,30 @@
+[project]
+name = "codeeval"
+version = "0.1.0"
+requires-python = ">=3.11"
+dependencies = [
+    "fastapi[standard]",
+    "sqlalchemy[asyncio]",
+    "asyncpg",
+    "alembic",
+    "celery[redis]",
+    "PyGithub",
+    "httpx",
+    "python-jose[cryptography]",
+    "bcrypt",
+    "python-multipart",
+    "pydantic-settings",
+]
+
+[tool.pytest.ini_options]
+asyncio_mode = "auto"
+
+[dependency-groups]
+dev = [
+    "pytest",
+    "pytest-asyncio",
+    "httpx",
+    "pytest-cov",
+    "ruff",
+    "aiosqlite",
+]
